@@ -4,6 +4,7 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
@@ -34,6 +35,7 @@ class MainActivity : ComponentActivity() {
 fun Play(modifier: Modifier = Modifier) {
     var lucky = (1..100).random()
 
+    Column(modifier = modifier) {
     Text(
 
         text = "樂透數字(1-100)為 $lucky",
@@ -44,7 +46,7 @@ fun Play(modifier: Modifier = Modifier) {
         onClick = { lucky = (1..100).random() }
     ) {
         Text("重新產生樂透碼")
+        }
     }
-
 }
 
